@@ -1,6 +1,6 @@
 ### Article title (English)
 
-Sedex-Audited Factory in China: How to Verify
+Verify a Sedex-Audited Factory in China
 
 ### URL slug (optional)
 
