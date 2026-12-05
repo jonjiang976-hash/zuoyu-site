@@ -30,13 +30,13 @@ What actually exists:
 | Audit reference (e.g. ZAA600231250) | The identifier a buyer uses to find the site record |
 | CAPR | Corrective Action Plan Report: the findings and what the site agreed to fix |
 
-Most European brands ask for a **SMETA 4-pillar audit less than 12 months old**, with the CAPR, and want to see the corrective actions closed rather than promised.
+Sedex's own guidance treats a SMETA report as a reasonable picture of conditions for up to **24 months**, while most European buyers we work with still set **12 months** as their internal threshold and ask for the CAPR. Both numbers matter: the first is what the platform considers current, the second is what your customer's compliance team will actually accept.
 
 ## How to verify a Chinese factory's Sedex claim: five steps
 
-1. **Ask for the site reference**, not a certificate. The reference is a short alphanumeric code that resolves to a specific production site, not a head office and not a trading company. Ours is **ZAA600231250**.
+1. **Ask for the references, not a certificate.** A Sedex record carries three different numbers: a company reference for the legal entity, a site reference for each production site, and the audit reference printed on the SMETA report. Ask for all three and check they point to the same legal entity and the same address as your invoice. Ours is **ZAA600231250**.
 2. **Ask them to grant your account access.** In Sedex, a supplier can link a site record to a buyer's account. If they can only send you a PDF, you are looking at a photograph of a document, not a record.
-3. **Check the audit type and date.** A 2-pillar audit from 2021 does not answer a 2026 question. Ask for the audit year, the pillar count, and whether it was announced or semi-announced.
+3. **Check the type and date, then verify the audit on Sedex's public tool.** A 2-pillar audit from 2021 does not answer a 2026 question. Ask for the audit reference printed on the report, the pillar count, and the audit company; paste the reference into [Sedex's SMETA audit verifier](https://www.sedex.com/audit-verifier/) and confirm the audit company appears on Sedex's approved list. A PDF can be edited between mailboxes; the verifier cannot.
 4. **Read the CAPR.** Every SMETA audit produces findings. A factory with zero findings on a first audit is unusual; a factory that cannot show you the corrective actions is telling you it never shared the report with a buyer.
 5. **Separate labour from product.** SMETA says nothing about fabric composition, chemical restrictions or product quality. Those come from REACH testing, and from the certificates a factory holds on the product side.
 
@@ -55,7 +55,7 @@ A factory that answers all six with "we are Sedex audited" is answering one ques
 
 - **"Sedex certified"** in writing. Not a category that exists.
 - **A reference that does not resolve** when you search it in Sedex, or resolves to a different entity name than the invoice.
-- **An audit older than 12 months**, presented as current.
+- **An audit older than the threshold your compliance team uses** (12 months for most European buyers, 24 months at the outside), presented as current.
 - **No CAPR**, or findings described verbally.
 - **A site record for an office** while production happens somewhere else. SMETA covers the site audited, not the group.
 
