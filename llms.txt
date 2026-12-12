@@ -8,6 +8,9 @@ Last updated: 2026-12-04
 - [Zuoyu Garment](https://zuoyugarment.com/): factory homepage — what runs in-house, MOQ, sample and bulk lead times, price bands by category.
 - [All sourcing guides](https://zuoyugarment.com/blog/): index of every buyer guide published by the factory.
 
+## Français
+- [Combien pèse un jean ?](https://zuoyugarment.com/fr/combien-pese-un-jean/) : guide en français - poids par taille et par tissu, en grammes et en livres.
+
 ## Español
 - [¿Cuánto pesa un pantalón vaquero?](https://zuoyugarment.com/es/cuanto-pesa-un-pantalon-vaquero/): guía en español - peso por talla y por tejido, en gramos y libras.
 
