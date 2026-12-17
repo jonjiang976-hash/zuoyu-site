@@ -14,6 +14,7 @@
   function send(name) {
     if (!name || sent[name]) return;
     sent[name] = 1;
+    try { if (window.__zyGA && window.gtag) window.gtag('event', name, {page_path: location.pathname}); } catch (e) {}
     var payload = JSON.stringify({ e: name, p: location.pathname.slice(0, 120) });
     try {
       if (navigator.sendBeacon) {

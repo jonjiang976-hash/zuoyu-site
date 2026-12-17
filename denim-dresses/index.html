@@ -106,6 +106,21 @@
   ]
 }
 </script>
+<script>
+(function(){
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=window.gtag||function(){dataLayer.push(arguments);};
+  window.zyLoadGA=function(){
+    if(window.__zyGA)return; window.__zyGA=1;
+    gtag('js', new Date());
+    gtag('config', 'G-84LSV4ZPY2');
+    var s=document.createElement('script'); s.async=true;
+    s.src='https://www.googletagmanager.com/gtag/js?id=G-84LSV4ZPY2';
+    document.head.appendChild(s);
+  };
+  try{ if(localStorage.getItem('zy_consent')==='granted'){ window.zyLoadGA(); } }catch(e){}
+})();
+</script>
 </head>
 <body>
 
@@ -255,5 +270,39 @@
 <a class="wa" href="https://wa.me/8613827005889">WhatsApp us</a>
 <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a59c7a464ae246f8',t:'MTc5NDU1OTI4OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a59c7a464ae246f8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"186d8a6af8714a3fa6d13f585ac8b53c","r":1,"spa":2}' crossorigin="anonymous"></script>
 <script src="/assets/evt.js" defer></script>
+<div id="zy-consent" class="zy-consent" style="display:none" role="dialog" aria-label="Cookie choice">
+  <div class="zy-consent-txt"><strong>Cookies.</strong> This site counts visits without cookies. With your permission it also uses Google Analytics to see which pages help buyers &mdash; no ads, no data sold. <a href="/privacy-policy/">Privacy policy</a></div>
+  <div class="zy-consent-btns">
+    <button type="button" id="zy-consent-no">Essential only</button>
+    <button type="button" id="zy-consent-yes">Allow analytics</button>
+  </div>
+</div>
+<style>
+.zy-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:920px;margin:0 auto;background:#12283f;color:#fff;padding:14px 18px;border-radius:8px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:.9rem;line-height:1.45;box-shadow:0 8px 28px rgba(0,0,0,.28)}
+.zy-consent-txt{flex:1 1 380px}
+.zy-consent a{color:#fff;text-decoration:underline}
+.zy-consent-btns{display:flex;gap:8px;flex:0 0 auto}
+.zy-consent button{font:inherit;font-size:.85rem;padding:.5rem .9rem;border-radius:4px;cursor:pointer;border:1px solid #fff;background:transparent;color:#fff}
+.zy-consent button#zy-consent-yes{background:#fff;color:#12283f;font-weight:600}
+</style>
+<script>
+(function(){
+  var box=document.getElementById('zy-consent');
+  if(!box)return;
+  function choice(){try{return localStorage.getItem('zy_consent');}catch(e){return null;}}
+  function show(){box.style.display='flex';}
+  function hide(){box.style.display='none';}
+  function set(v){
+    try{localStorage.setItem('zy_consent',v);}catch(e){}
+    if(v==='granted'&&window.zyLoadGA){window.zyLoadGA();}
+    hide();
+  }
+  var yes=document.getElementById('zy-consent-yes'), no=document.getElementById('zy-consent-no');
+  if(yes)yes.addEventListener('click',function(){set('granted');});
+  if(no)no.addEventListener('click',function(){set('denied');});
+  window.zyCookieSettings=function(){show();};
+  if(!choice()){show();}
+})();
+</script>
 </body>
 </html>
