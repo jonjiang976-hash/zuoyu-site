@@ -136,6 +136,14 @@
     "@type": "Answer",
     "text": "We send daylight flat-lay and detail photographs of the sample with the measurement report - enough to check the sample and to draft a listing. We do not run studio campaigns, AI model imagery or copywriting as a service. For a campaign, a local studio or an AI tool is a better fit than a factory; if AI imagery is used, label it as AI-generated and base it on the real sample photos rather than changing fit, colour or wash."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "How much does a sample cost, and how long does it take?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A simple style is USD 45 and takes 7-10 working days; a style that needs a new wash, heavy distressing, print or embroidery is USD 100 and takes 15-20 working days. The first sample per style is credited against the bulk invoice; additional rounds are charged at the same rate and are not credited. Where a page quotes 10-15 days, that is the blended planning range for a first sample - use the split above to plan a launch date."
+   }
   }
  ]
 }</script>
@@ -179,7 +187,7 @@
   <div class="page-head"><div class="wrap">
     <p class="eyebrow">Buyer FAQ</p>
     <h1>Questions buyers ask before the first order</h1>
-    <p class="lede" style="max-width:70ch">Fourteen questions, answered with numbers instead of adjectives. Where the honest answer is "no", it says no.</p>
+    <p class="lede" style="max-width:70ch">Fifteen questions, answered with numbers instead of adjectives. Where the honest answer is "no", it says no.</p>
   </div></div>
 
   <section>
@@ -197,7 +205,21 @@
 
         <details><summary>How long does a sample take?</summary>
           <p>10–15 days for a first sample, shipped with a measurement report against your size chart and daylight wash photographs. The sample fee is USD 45 (simple) or USD 100 (complex wash) per style and is credited against the bulk invoice.</p></details>
+      <details><summary>How much does a sample cost, and how long does it take?</summary>
+        <p>Two rates, not one. A simple style is <strong>USD 45</strong> and takes <strong>7&ndash;10 working days</strong>; a style that needs a new wash, heavy distressing, print or embroidery is <strong>USD 100</strong> and takes <strong>15&ndash;20 working days</strong>. The first sample per style is credited against the bulk invoice; additional rounds are charged at the same rate and are not credited.</p>
+        <div class="table-scroll"><table class="fact-table">
+          <caption>Sampling at a glance</caption>
+          <tbody>
+            <tr><th>Simple style</th><td>USD 45 &middot; 7&ndash;10 working days</td></tr>
+            <tr><th>New wash / heavy work</th><td>USD 100 &middot; 15&ndash;20 working days</td></tr>
+            <tr><th>Additional round</th><td>Same rate &middot; not credited</td></tr>
+            <tr><th>First sample per style</th><td>Credited against the bulk invoice</td></tr>
+          </tbody>
+        </table></div>
+        <p>Where other pages on this site quote &ldquo;10&ndash;15 days&rdquo;, that is the blended planning range for a first sample. Use the split above when you are setting a launch date or a budget.</p>
+      </details>
 
+      
         <details><summary>How long does bulk production take?</summary>
           <p>30–35 days after sample approval and deposit. Weekly photo updates are sent at cutting, sewing and wash stages.</p></details>
 
@@ -314,14 +336,15 @@
 .zy-consent-btns{display:flex;gap:8px;flex:0 0 auto}
 .zy-consent button{font:inherit;font-size:.85rem;padding:.5rem .9rem;border-radius:4px;cursor:pointer;border:1px solid #fff;background:transparent;color:#fff}
 .zy-consent button#zy-consent-yes{background:#fff;color:#12283f;font-weight:600}
+@media(max-width:560px){.zy-consent{left:10px;right:10px;bottom:10px;padding:12px 14px;gap:10px}.zy-consent-btns{width:100%}.zy-consent-btns button{flex:1 1 0}}
 </style>
 <script>
 (function(){
   var box=document.getElementById('zy-consent');
   if(!box)return;
   function choice(){try{return localStorage.getItem('zy_consent');}catch(e){return null;}}
-  function show(){box.style.display='flex';}
-  function hide(){box.style.display='none';}
+  function show(){box.style.display='flex';document.documentElement.classList.add('zy-consent-open');}
+  function hide(){box.style.display='none';document.documentElement.classList.remove('zy-consent-open');}
   function set(v){
     try{localStorage.setItem('zy_consent',v);}catch(e){}
     if(v==='granted'&&window.zyLoadGA){window.zyLoadGA();}

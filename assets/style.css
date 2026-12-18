@@ -406,3 +406,20 @@ dd{margin:.2rem 0 0;color:var(--ink-2)}
   .snapshot th{width:40%}
   .gallery-2{grid-template-columns:1fr}
 }
+
+/* ---------- audit P1: mobile header / hero / whatsapp / consent ---------- */
+@media (max-width:700px){
+  .site-head .wrap{min-height:0;padding-top:.55rem;padding-bottom:.55rem;gap:.3rem .8rem}
+  .brand-mark img{height:1.55rem!important}
+  .brand-sub{font-size:.56rem}
+  .nav{font-size:.76rem;gap:.8rem;padding-bottom:.1rem;-webkit-mask-image:linear-gradient(to right,#000 92%,transparent);mask-image:linear-gradient(to right,#000 92%,transparent)}
+  .head-cta{padding:.55rem .8rem;font-size:.66rem;letter-spacing:.07em}
+  h1{font-size:2.05rem;line-height:1.07;letter-spacing:-.02em;overflow-wrap:anywhere}
+  h2{font-size:1.65rem}
+  .lede{font-size:1rem;line-height:1.5}
+  body{padding-bottom:4.4rem}
+  .wa{padding:.68rem .85rem;font-size:.74rem;right:12px;bottom:12px}
+  .hero .wrap{padding-top:1.9rem;padding-bottom:2rem}
+}
+html.zy-consent-open .wa{bottom:112px}
+@media (max-width:700px){ html.zy-consent-open .wa{bottom:184px} }

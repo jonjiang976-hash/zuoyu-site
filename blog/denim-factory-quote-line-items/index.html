@@ -235,14 +235,15 @@
 .zy-consent-btns{display:flex;gap:8px;flex:0 0 auto}
 .zy-consent button{font:inherit;font-size:.85rem;padding:.5rem .9rem;border-radius:4px;cursor:pointer;border:1px solid #fff;background:transparent;color:#fff}
 .zy-consent button#zy-consent-yes{background:#fff;color:#12283f;font-weight:600}
+@media(max-width:560px){.zy-consent{left:10px;right:10px;bottom:10px;padding:12px 14px;gap:10px}.zy-consent-btns{width:100%}.zy-consent-btns button{flex:1 1 0}}
 </style>
 <script>
 (function(){
   var box=document.getElementById('zy-consent');
   if(!box)return;
   function choice(){try{return localStorage.getItem('zy_consent');}catch(e){return null;}}
-  function show(){box.style.display='flex';}
-  function hide(){box.style.display='none';}
+  function show(){box.style.display='flex';document.documentElement.classList.add('zy-consent-open');}
+  function hide(){box.style.display='none';document.documentElement.classList.remove('zy-consent-open');}
   function set(v){
     try{localStorage.setItem('zy_consent',v);}catch(e){}
     if(v==='granted'&&window.zyLoadGA){window.zyLoadGA();}
