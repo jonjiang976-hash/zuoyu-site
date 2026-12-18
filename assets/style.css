@@ -439,3 +439,28 @@ html.zy-consent-open .wa{bottom:112px}
   .wt-table caption{font-size:.72rem!important}
   .wt-table{font-variant-numeric:tabular-nums}
 }
+
+/* ---------- audit P3: menu button, icon-only WhatsApp, header languages, narrow tables ---------- */
+.nav-toggle .nav-toggle-bars{width:auto!important;height:auto!important;background:transparent!important;margin:0!important;display:inline-flex!important}
+.nav-toggle .nav-toggle-bars>span{display:block;width:18px;height:2.5px;background:#12283f;border-radius:1px;margin:0 auto}
+.nav-toggle .nav-toggle-txt{width:auto!important;height:auto!important;background:transparent!important;margin:0!important;display:inline!important}
+.nav-toggle-bars{display:inline-flex;flex-direction:column;justify-content:center;gap:4px}
+.wa{display:inline-flex;align-items:center;gap:.45rem}
+.wa-ico{width:17px;height:17px;flex:0 0 auto;display:block}
+.lang-switch{margin-left:1.1rem;padding-left:.9rem;border-left:1px solid var(--line,#dcdcd4);display:inline-flex;align-items:center;gap:.55rem;font-size:.76rem;font-weight:700;letter-spacing:.06em}
+.lang-switch a{color:var(--ink-2,#555);text-decoration:none;border:0;padding:0}
+.lang-switch a:hover{color:var(--ink,#12283f);text-decoration:underline}
+@media (max-width:700px){
+  .nav-toggle{display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:.45rem;width:auto;height:38px;margin-left:auto;padding:0 .7rem;border:1px solid #12283f;border-radius:6px;background:#fff;cursor:pointer}
+  .nav-toggle-txt{font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#12283f}
+  .site-head.nav-open .nav{gap:0}
+  .site-head.nav-open .lang-switch{margin:.45rem 0 0;padding:.5rem 0 0;border-left:0;border-top:1px solid #ecece6;gap:.9rem;font-size:.82rem}
+  .wa{padding:.55rem;width:46px;height:46px;justify-content:center;border-radius:50%;gap:0}
+  .wa-txt{display:none}
+  .wa-ico{width:22px;height:22px}
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+}
+@media (max-width:420px){
+  .wt-table th,.wt-table td{padding:.26rem .3rem!important;font-size:.73rem!important}
+  .wt-table caption{font-size:.68rem!important}
+}
