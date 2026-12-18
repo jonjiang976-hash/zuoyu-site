@@ -423,3 +423,19 @@ dd{margin:.2rem 0 0;color:var(--ink-2)}
 }
 html.zy-consent-open .wa{bottom:112px}
 @media (max-width:700px){ html.zy-consent-open .wa{bottom:184px} }
+
+/* ---------- audit P2: hamburger nav + mobile tables ---------- */
+.nav-toggle{display:none}
+@media (max-width:700px){
+  .head-cta{display:none!important}
+  .site-head .wrap{flex-wrap:wrap;align-items:center}
+  .nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:4px;width:40px;height:36px;margin-left:auto;padding:0;border:1px solid #cfcfc7;border-radius:6px;background:#fff;cursor:pointer}
+  .nav-toggle span{display:block;width:18px;height:2px;background:#12283f;margin:0 auto}
+  .site-head .nav{display:none}
+  .site-head.nav-open .nav{display:flex;flex-direction:column;flex:1 1 100%;width:100%;gap:.1rem;font-size:.9rem;padding:.15rem 0 .45rem;overflow:visible;-webkit-mask-image:none;mask-image:none}
+  .site-head.nav-open .nav a{padding:.5rem 0;border-bottom:1px solid #ecece6;white-space:normal}
+  .wt-table{max-width:100%}
+  .wt-table th,.wt-table td{padding:.32rem .38rem!important;font-size:.78rem!important}
+  .wt-table caption{font-size:.72rem!important}
+  .wt-table{font-variant-numeric:tabular-nums}
+}

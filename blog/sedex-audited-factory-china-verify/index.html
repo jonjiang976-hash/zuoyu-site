@@ -155,7 +155,7 @@
 <body>
 <header class="site-head"><div class="wrap">
   <a class="brand" href="/"><span class="brand-mark" style="display:block"><img src="/assets/img/logo-zuoyu.png" alt="Zuoyu Garment — denim OEM manufacturer" width="487" height="96" style="display:block;height:1.95rem;width:auto" decoding="async"></span><span class="brand-sub">Garment · Denim OEM</span></a>
-  <nav class="nav" aria-label="Main">
+  <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button> <nav class="nav" id="site-nav" aria-label="Main">
     <a href="/#products" aria-current="page">Products</a>
     <a href="/capabilities/">Capabilities</a>
     <a href="/factory-certifications/">Factory &amp; Certifications</a>
@@ -331,5 +331,6 @@
   if(!choice()){show();}
 })();
 </script>
+<script>(function(){var h=document.querySelector('.site-head'),b=h&&h.querySelector('.nav-toggle');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('nav-open');b.setAttribute('aria-expanded',o?'true':'false');});Array.prototype.forEach.call(h.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>

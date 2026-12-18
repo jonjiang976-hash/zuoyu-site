@@ -127,7 +127,7 @@
 
 <header class="site-head"><div class="wrap">
   <a class="brand" href="/"><span class="brand-mark" style="display:block"><img src="/assets/img/logo-zuoyu.png" alt="Zuoyu Garment — denim OEM manufacturer" width="487" height="96" style="display:block;height:1.95rem;width:auto" decoding="async"></span><span class="brand-sub">Garment · Denim OEM</span></a>
-  <nav class="nav" aria-label="Main">
+  <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button> <nav class="nav" id="site-nav" aria-label="Main">
     <a href="/#products" aria-current="page">Products</a>
     <a href="/capabilities/">Capabilities</a>
     <a href="/factory-certifications/">Factory &amp; Certifications</a>
@@ -194,7 +194,7 @@
           <tr><th>Sizes</th><td>EU 34–46 / US 2–16 base run; extended and plus-size grading on request.</td></tr>
           <tr><th>Finishing</th><td>Topstitch programmes, twin-needle, French and flat-felled seams, panel and yokes as specified.</td></tr>
           <tr><th>Trims</th><td>Corozo, metal or shank buttons, zips, D-rings and belt hardware matched to your reference.</td></tr>
-          <tr><th>Minimum order</th><td>150 pcs per style per colour. The per-colour minimum is quoted with the style; adding a colour to an existing style does not reset the style minimum.</td></tr>
+          <tr><th>Minimum order</th><td>150 pcs per style per colour. Adding a colour means another 150 pieces in that colour — the minimum is not shared across colours.</td></tr>
           <tr><th>Price band</th><td>USD 14–19 per piece, FOB Shenzhen.</td></tr>
           <tr><th>Sampling</th><td>10–15 days. Sampling fee USD 45 (simple) or USD 100 (complex wash) per style, first sample credited against the bulk invoice.</td></tr>
           <tr><th>Bulk lead time</th><td>30–35 days after sample approval and deposit.</td></tr>
@@ -227,7 +227,7 @@
     <a class="btn btn-ghost" href="/contact/">Start a brief</a>
   </div></section>
 <p style="margin-top:1.5rem">Related: <a href="/tools/denim-size-chart/">Size chart: EU / US / UK / JP</a></p>
-<p class="note" style="margin-top:1.5rem">Made to order at 150 pieces per style: <a href="/denim-manufacturer-china/">how an order runs at our denim factory</a>.</p>
+<p class="note" style="margin-top:1.5rem">Made to order at 150 pieces per style per colour: <a href="/denim-manufacturer-china/">how an order runs at our denim factory</a>.</p>
 </main>
 
 <footer class="site-foot"><div class="wrap">
@@ -306,5 +306,6 @@
   if(!choice()){show();}
 })();
 </script>
+<script>(function(){var h=document.querySelector('.site-head'),b=h&&h.querySelector('.nav-toggle');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('nav-open');b.setAttribute('aria-expanded',o?'true':'false');});Array.prototype.forEach.call(h.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>

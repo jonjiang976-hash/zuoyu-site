@@ -44,7 +44,7 @@
     },
     {
       "@type": "FAQPage",
-      "mainEntity": [{"@type":"Question","name":"Does laser wash replace hand sanding?","acceptedAnswer":{"@type":"Answer","text":"No. Laser is repeatable and uses less water for whiskers, honeycomb and placement graphics, but it cannot reproduce the irregular hand-feel of stone or hand abrasion. Most vintage briefs mix laser with a hand process."}},{"@type":"Question","name":"Can you match a wash from a photograph?","acceptedAnswer":{"@type":"Answer","text":"We can move toward it. A photograph flattens a three-dimensional fade, so the first sample usually needs a correction round. Sending the physical garment removes most of that risk."}},{"@type":"Question","name":"Is wash included in the unit price?","acceptedAnswer":{"@type":"Answer","text":"No. Wash is quoted separately as its own line item so you can see what the finish costs before committing to a quantity."}}]
+      "mainEntity": [{"@type":"Question","name":"Does laser wash replace hand sanding?","acceptedAnswer":{"@type":"Answer","text":"No. Laser is repeatable and uses less water for whiskers, honeycomb and placement graphics, but it cannot reproduce the irregular hand-feel of stone or hand abrasion. Most vintage briefs mix laser with a hand process."}},{"@type":"Question","name":"Can you match a wash from a photograph?","acceptedAnswer":{"@type":"Answer","text":"We can move toward it. A photograph flattens a three-dimensional fade, so the first sample usually needs a correction round. Sending the physical garment removes most of that risk."}},{"@type":"Question","name":"Is wash included in the unit price?","acceptedAnswer":{"@type":"Answer","text":"Yes, for the standard programme. The quotation shows the wash as its own line item, so you can see what the finish costs before committing to a quantity; a new wash development or heavy hand work is quoted separately."}}]
     }
   ]
 }
@@ -68,7 +68,7 @@
 <body>
 <header class="site-head"><div class="wrap">
   <a class="brand" href="/"><span class="brand-mark" style="display:block"><img src="/assets/img/logo-zuoyu.png" alt="Zuoyu Garment — denim OEM manufacturer" width="487" height="96" style="display:block;height:1.95rem;width:auto" decoding="async"></span><span class="brand-sub">Garment · Denim OEM</span></a>
-  <nav class="nav" aria-label="Main">
+  <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button> <nav class="nav" id="site-nav" aria-label="Main">
     <a href="/#products" aria-current="page">Products</a>
     <a href="/capabilities/">Capabilities</a>
     <a href="/factory-certifications/">Factory &amp; Certifications</a>
@@ -117,7 +117,7 @@
 <p>Cost follows the number of process steps, not the number of adjectives in your brief. A one-step enzyme wash and a five-step vintage reproduction are different projects at the same fabric weight.</p>
 <h2>What buyers get wrong</h2>
 <p><strong>Specifying a finish from a photo.</strong> A photograph flattens a three-dimensional fade. Send the garment if you have it; if you do not, expect the first sample to move the wash toward your reference rather than land on it.</p>
-<p><strong>Assuming the wash is included in the unit price.</strong> We quote wash separately, on purpose: you should be able to see what the finish costs before you commit to a quantity. The unit price in the category pages is the garment; wash is a line item.</p>
+<p><strong>Assuming every finish is included in the band.</strong> The standard programme is; a new wash development or heavy hand placement is quoted separately. The quotation still shows the wash as its own line so you can see what the finish costs before you commit to a quantity.</p>
 <p><strong>Treating laser as a replacement for everything.</strong> Laser gives repeatability and lower water use, but it cannot reproduce the irregular hand-feel of stone abrasion. Skilled buyers mix processes instead of replacing one with another.</p>
 <p><strong>Forgetting the compliance question.</strong> Some buyers ask for a finish they associate with "sustainable denim" and then discover the claim cannot be supported by documents. We do not hold GRS certification, so we do not describe any finish as recycled or GRS-certified. What we can document is OEKO-TEX Standard 100 for the listed articles, SMETA audited labour practices, and a third-party lab test report for the garment.</p>
 <h2>How a finish gets approved</h2>
@@ -140,7 +140,7 @@
       <div class="faq">
         <details><summary>Does laser wash replace hand sanding?</summary><p>No. Laser is repeatable and uses less water for whiskers, honeycomb and placement graphics, but it cannot reproduce the irregular hand-feel of stone or hand abrasion. Most vintage briefs mix laser with a hand process.</p></details>
         <details><summary>Can you match a wash from a photograph?</summary><p>We can move toward it. A photograph flattens a three-dimensional fade, so the first sample usually needs a correction round. Sending the physical garment removes most of that risk.</p></details>
-        <details><summary>Is wash included in the unit price?</summary><p>No. Wash is quoted separately as its own line item so you can see what the finish costs before committing to a quantity.</p></details>
+        <details><summary>Is wash included in the unit price?</summary><p>Yes, for the standard programme. The quotation shows the wash as its own line item, so you can see what the finish costs before committing to a quantity; a new wash development or heavy hand work is quoted separately.</p></details>
       </div>
 
       <div class="divider-label">Related reading</div>
@@ -229,5 +229,6 @@
   if(!choice()){show();}
 })();
 </script>
+<script>(function(){var h=document.querySelector('.site-head'),b=h&&h.querySelector('.nav-toggle');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('nav-open');b.setAttribute('aria-expanded',o?'true':'false');});Array.prototype.forEach.call(h.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>

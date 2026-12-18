@@ -53,7 +53,7 @@
 
 <header class="site-head"><div class="wrap">
   <a class="brand" href="/"><span class="brand-mark" style="display:block"><img src="/assets/img/logo-zuoyu.png" alt="Zuoyu Garment — denim OEM manufacturer" width="487" height="96" style="display:block;height:1.95rem;width:auto" decoding="async"></span><span class="brand-sub">Garment · Denim OEM</span></a>
-  <nav class="nav" aria-label="Main">
+  <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button> <nav class="nav" id="site-nav" aria-label="Main">
     <a href="/#products">Products</a>
     <a href="/capabilities/" aria-current="page">Capabilities</a>
     <a href="/factory-certifications/">Factory &amp; Certifications</a>
@@ -90,7 +90,7 @@
           <tr><th>Sample making</th><td><strong>In-house.</strong> Dedicated sample room with full-time machinists. First samples in 10–15 days, with a measurement report.</td></tr>
           <tr><th>Fabric sourcing</th><td><strong>Managed, not milled by us.</strong> Denim is bought from mills in Guangdong against your required weight, composition and shade. We confirm the mill and the article before cutting.</td></tr>
           <tr><th>Cutting</th><td><strong>In-house.</strong> In-house cutting; marker making for fabric utilisation on multi-size orders.</td></tr>
-          <tr><th>Sewing</th><td><strong>In-house.</strong> 4 sewing lines, 90,000 pieces per month across jeans, jackets, skirts and dresses.</td></tr>
+          <tr><th>Sewing</th><td><strong>In-house.</strong> 4 sewing lines, around 90,000 pieces per month across jeans, jackets, skirts and dresses (deliverable, wash-dependent).</td></tr>
           <tr><th>Laundry &amp; wash</th><td><strong>In-house.</strong> In-house laundry. Programme: stone wash, enzyme wash, laser whiskers and ozone bleaching. Sealed standards kept per order.</td></tr>
           <tr><th>Laser &amp; ozone finishing</th><td><strong>In-house.</strong> Laser marking for whiskers and patterns; ozone and e-flow where the brief requires a lower-water finish.</td></tr>
           <tr><th>Embroidery &amp; printing</th><td><strong>Outsourced within the cluster.</strong> Managed by us, scheduled into the same production calendar.</td></tr>
@@ -113,7 +113,7 @@
       <h2>Sampling, stated as a process rather than a promise</h2>
       <ol class="steps">
         <li><div><b>Brief review</b><p>We read the tech pack for gaps before quoting. A missing measurement or an unstated trim is flagged in the quotation, not discovered in the sample.</p></div></li>
-        <li><div><b>Quotation</b><p>Costed quotation in 2 working days with the wash priced separately, so you can see what the finish costs.</p></div></li>
+        <li><div><b>Quotation</b><p>Costed quotation in 2 working days with the wash included in the band and shown as its own line, so you can see what the finish costs.</p></div></li>
         <li><div><b>First sample</b><p>10–15 days. Ships with a measurement report against your size chart and wash photographs under daylight.</p></div></li>
         <li><div><b>Fit and wash review</b><p>You comment on measurements, not on "it feels off". We re-quote only if the construction changes.</p></div></li>
         <li><div><b>Approval and bulk</b><p>Approved sample and sealed wash standard become the production reference. Bulk runs 30–35 days.</p></div></li>
@@ -124,7 +124,7 @@
 
       <div class="divider-label">Capacity at a glance</div>
       <div class="grid grid-4">
-        <div class="stat"><b>90,000</b><span>pcs / month</span></div>
+        <div class="stat"><b>~90,000</b><span>pcs / month, wash-dependent</span></div>
         <div class="stat"><b>4</b><span>sewing lines</span></div>
         <div class="stat"><b>2,300</b><span>m² floor space</span></div>
         <div class="stat"><b>2019</b><span>manufacturing since</span></div>
@@ -227,5 +227,6 @@
   if(!choice()){show();}
 })();
 </script>
+<script>(function(){var h=document.querySelector('.site-head'),b=h&&h.querySelector('.nav-toggle');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('nav-open');b.setAttribute('aria-expanded',o?'true':'false');});Array.prototype.forEach.call(h.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>

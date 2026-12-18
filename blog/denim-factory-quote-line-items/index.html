@@ -44,7 +44,7 @@
     },
     {
       "@type": "FAQPage",
-      "mainEntity": [{"@type":"Question","name":"Why is the wash not included in the unit price?","acceptedAnswer":{"@type":"Answer","text":"Because wash cost depends on process steps, laundry time and hand work, which vary per style. Keeping it as its own line is the only way to compare two factories fairly."}},{"@type":"Question","name":"Should tooling be a separate cost?","acceptedAnswer":{"@type":"Answer","text":"Yes. Custom buttons, rivets or moulds are one-off costs; spreading them into the unit price hides them and makes the quote wrong at any quantity other than the one quoted."}},{"@type":"Question","name":"What is usually missing from a factory quote?","acceptedAnswer":{"@type":"Answer","text":"Freight and duties, third-party inspection, testing, and payment or banking fees. A complete quote either includes them or states that they are excluded."}},{"@type":"Question","name":"How long is a denim quotation valid?","acceptedAnswer":{"@type":"Answer","text":"It is valid for the specification it was written against. A change of fabric, wash, quantity or hardware re-opens the lines it affects."}}]
+      "mainEntity": [{"@type":"Question","name":"Is the wash included in the unit price?","acceptedAnswer":{"@type":"Answer","text":"Yes, for the standard programme (stone, enzyme, laser whiskers, ozone). The quotation still shows the wash as its own line, because cost depends on process steps, laundry time and hand work, which vary per style; a new wash development or heavy hand placement is quoted separately."}},{"@type":"Question","name":"Should tooling be a separate cost?","acceptedAnswer":{"@type":"Answer","text":"Yes. Custom buttons, rivets or moulds are one-off costs; spreading them into the unit price hides them and makes the quote wrong at any quantity other than the one quoted."}},{"@type":"Question","name":"What is usually missing from a factory quote?","acceptedAnswer":{"@type":"Answer","text":"Freight and duties, third-party inspection, testing, and payment or banking fees. A complete quote either includes them or states that they are excluded."}},{"@type":"Question","name":"How long is a denim quotation valid?","acceptedAnswer":{"@type":"Answer","text":"It is valid for the specification it was written against. A change of fabric, wash, quantity or hardware re-opens the lines it affects."}}]
     }
   ]
 }
@@ -68,7 +68,7 @@
 <body>
 <header class="site-head"><div class="wrap">
   <a class="brand" href="/"><span class="brand-mark" style="display:block"><img src="/assets/img/logo-zuoyu.png" alt="Zuoyu Garment — denim OEM manufacturer" width="487" height="96" style="display:block;height:1.95rem;width:auto" decoding="async"></span><span class="brand-sub">Garment · Denim OEM</span></a>
-  <nav class="nav" aria-label="Main">
+  <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button> <nav class="nav" id="site-nav" aria-label="Main">
     <a href="/#products" aria-current="page">Products</a>
     <a href="/capabilities/">Capabilities</a>
     <a href="/factory-certifications/">Factory &amp; Certifications</a>
@@ -100,7 +100,7 @@
 <table class="fact-table">
 <tbody>
 <tr><th>1. Fabric</th><td>Weight, composition, shade and mill. The biggest single line, and the one most often quoted as "similar denim".</td></tr>
-<tr><th>2. Wash</th><td>Process steps, laundry time and hand work, quoted as its own line because it varies per style.</td></tr>
+<tr><th>2. Wash</th><td>Process steps, laundry time and hand work, included in the band and shown as its own line because it varies per style.</td></tr>
 <tr><th>3. Cutting</th><td>Marker efficiency, panels per garment and fabric utilisation. Better markers show up here, not in the fabric price.</td></tr>
 <tr><th>4. Sewing labour</th><td>Operations per garment: a five-pocket jean and a cargo with four extra pockets are different labour, not different fabric.</td></tr>
 <tr><th>5. Hardware</th><td>Buttons, rivets, zips, D-rings. Branded hardware adds a tooling line.</td></tr>
@@ -143,7 +143,7 @@
 <li><strong>Hardware or labels</strong> — new tooling, new lead time.</li>
 </ul>
 <h2>What we put in our own quotes</h2>
-<p>We quote per style with the wash, hardware and tooling as separate lines, FOB Shenzhen as the default term, and the sample fee shown as a credit against the bulk invoice. If a line does not apply to your style it is absent rather than zero, so you can see what was actually considered.</p>
+<p>We quote per style with the wash shown as its own line (included in the band), and hardware and tooling as separate lines, FOB Shenzhen as the default term, and the sample fee shown as a credit against the bulk invoice. If a line does not apply to your style it is absent rather than zero, so you can see what was actually considered.</p>
 <h2>Where to go next</h2>
 <ul>
 <li><a href="/how-to-order/">How to order: step by step</a></li>
@@ -163,7 +163,7 @@
 </ul>
       <div class="divider-label">Buyer questions</div>
       <div class="faq">
-        <details><summary>Why is the wash not included in the unit price?</summary><p>Because wash cost depends on process steps, laundry time and hand work, which vary per style. Keeping it as its own line is the only way to compare two factories fairly.</p></details>
+        <details><summary>Is the wash included in the unit price?</summary><p>Yes, for the standard programme (stone, enzyme, laser whiskers, ozone). The quotation still shows the wash as its own line, because cost depends on process steps, laundry time and hand work, which vary per style; a new wash development or heavy hand placement is quoted separately.</p></details>
         <details><summary>Should tooling be a separate cost?</summary><p>Yes. Custom buttons, rivets or moulds are one-off costs; spreading them into the unit price hides them and makes the quote wrong at any quantity other than the one quoted.</p></details>
         <details><summary>What is usually missing from a factory quote?</summary><p>Freight and duties, third-party inspection, testing, and payment or banking fees. A complete quote either includes them or states that they are excluded.</p></details>
         <details><summary>How long is a denim quotation valid?</summary><p>It is valid for the specification it was written against. A change of fabric, wash, quantity or hardware re-opens the lines it affects.</p></details>
@@ -256,5 +256,6 @@
   if(!choice()){show();}
 })();
 </script>
+<script>(function(){var h=document.querySelector('.site-head'),b=h&&h.querySelector('.nav-toggle');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('nav-open');b.setAttribute('aria-expanded',o?'true':'false');});Array.prototype.forEach.call(h.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>

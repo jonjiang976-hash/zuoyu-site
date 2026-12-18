@@ -44,7 +44,7 @@
     },
     {
       "@type": "FAQPage",
-      "mainEntity": [{"@type":"Question","name":"Is denim wash included in the unit price?","acceptedAnswer":{"@type":"Answer","text":"No. We quote the garment and the wash as separate lines so you can see what the finish costs before committing to a quantity."}},{"@type":"Question","name":"Why do factories price wash separately?","acceptedAnswer":{"@type":"Answer","text":"Because wash cost is driven by process steps, laundry time and hand work, not by the garment. A separate line is the only way to compare two factories fairly."}},{"@type":"Question","name":"Can laser replace stone washing?","acceptedAnswer":{"@type":"Answer","text":"No. Laser is repeatable and uses less water for whiskers and graphics, but it cannot reproduce the irregular hand-feel of stone abrasion. Most vintage briefs mix both."}},{"@type":"Question","name":"How long does wash development take?","acceptedAnswer":{"@type":"Answer","text":"The wash is developed during the 10-15 day sample stage, so you approve a physical standard before bulk starts. A change of fabric, trim or recipe after approval means a new sample and a new standard."}}]
+      "mainEntity": [{"@type":"Question","name":"Is denim wash included in the unit price?","acceptedAnswer":{"@type":"Answer","text":"Yes, for the standard programme. The band includes the wash, and the quotation shows it as its own line so you can see what the finish costs before committing to a quantity; a new wash development is quoted separately."}},{"@type":"Question","name":"Why do factories price wash separately?","acceptedAnswer":{"@type":"Answer","text":"Because wash cost is driven by process steps, laundry time and hand work, not by the garment. Showing it as its own line, included in the band, is the only way to compare two factories fairly."}},{"@type":"Question","name":"Can laser replace stone washing?","acceptedAnswer":{"@type":"Answer","text":"No. Laser is repeatable and uses less water for whiskers and graphics, but it cannot reproduce the irregular hand-feel of stone abrasion. Most vintage briefs mix both."}},{"@type":"Question","name":"How long does wash development take?","acceptedAnswer":{"@type":"Answer","text":"The wash is developed during the 10-15 day sample stage, so you approve a physical standard before bulk starts. A change of fabric, trim or recipe after approval means a new sample and a new standard."}}]
     }
   ]
 }
@@ -68,7 +68,7 @@
 <body>
 <header class="site-head"><div class="wrap">
   <a class="brand" href="/"><span class="brand-mark" style="display:block"><img src="/assets/img/logo-zuoyu.png" alt="Zuoyu Garment — denim OEM manufacturer" width="487" height="96" style="display:block;height:1.95rem;width:auto" decoding="async"></span><span class="brand-sub">Garment · Denim OEM</span></a>
-  <nav class="nav" aria-label="Main">
+  <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button> <nav class="nav" id="site-nav" aria-label="Main">
     <a href="/#products" aria-current="page">Products</a>
     <a href="/capabilities/">Capabilities</a>
     <a href="/factory-certifications/">Factory &amp; Certifications</a>
@@ -140,8 +140,8 @@
 </ul>
       <div class="divider-label">Buyer questions</div>
       <div class="faq">
-        <details><summary>Is denim wash included in the unit price?</summary><p>No. We quote the garment and the wash as separate lines so you can see what the finish costs before committing to a quantity.</p></details>
-        <details><summary>Why do factories price wash separately?</summary><p>Because wash cost is driven by process steps, laundry time and hand work, not by the garment. A separate line is the only way to compare two factories fairly.</p></details>
+        <details><summary>Is denim wash included in the unit price?</summary><p>Yes, for the standard programme. The band includes the wash, and the quotation shows it as its own line so you can see what the finish costs before committing to a quantity; a new wash development is quoted separately.</p></details>
+        <details><summary>Why do factories price wash separately?</summary><p>Because wash cost is driven by process steps, laundry time and hand work, not by the garment. Showing it as its own line, included in the band, is the only way to compare two factories fairly.</p></details>
         <details><summary>Can laser replace stone washing?</summary><p>No. Laser is repeatable and uses less water for whiskers and graphics, but it cannot reproduce the irregular hand-feel of stone abrasion. Most vintage briefs mix both.</p></details>
         <details><summary>How long does wash development take?</summary><p>The wash is developed during the 10-15 day sample stage, so you approve a physical standard before bulk starts. A change of fabric, trim or recipe after approval means a new sample and a new standard.</p></details>
       </div>
@@ -232,5 +232,6 @@
   if(!choice()){show();}
 })();
 </script>
+<script>(function(){var h=document.querySelector('.site-head'),b=h&&h.querySelector('.nav-toggle');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('nav-open');b.setAttribute('aria-expanded',o?'true':'false');});Array.prototype.forEach.call(h.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>

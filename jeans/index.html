@@ -127,7 +127,7 @@
 
 <header class="site-head"><div class="wrap">
   <a class="brand" href="/"><span class="brand-mark" style="display:block"><img src="/assets/img/logo-zuoyu.png" alt="Zuoyu Garment — denim OEM manufacturer" width="487" height="96" style="display:block;height:1.95rem;width:auto" decoding="async"></span><span class="brand-sub">Garment · Denim OEM</span></a>
-  <nav class="nav" aria-label="Main">
+  <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button> <nav class="nav" id="site-nav" aria-label="Main">
     <a href="/#products" aria-current="page">Products</a>
     <a href="/capabilities/">Capabilities</a>
     <a href="/factory-certifications/">Factory &amp; Certifications</a>
@@ -165,7 +165,7 @@
   <section>
     <div class="wrap">
       <div class="answer">
-        <p><strong>Short answer for buyers:</strong> send a tech pack or a reference sample; we return a costed quotation in 2 working days with the wash priced separately, then a first sample in 10–15 days with a measurement report against your size chart.</p>
+        <p><strong>Short answer for buyers:</strong> send a tech pack or a reference sample; we return a costed quotation in 2 working days with the wash included in the band and shown as its own line, then a first sample in 10–15 days with a measurement report against your size chart.</p>
       </div>
 
       <div class="snapshot">
@@ -177,7 +177,7 @@
             <tr><th>Wash</th><td>Stone, enzyme, laser whiskers, ozone bleaching</td></tr>
             <tr><th>Sizes</th><td>Men's W28-W44 · women's W24-W34 · plus-size grading on request</td></tr>
             <tr><th>MOQ</th><td>150 pcs per style per colour</td></tr>
-            <tr><th>Price</th><td>USD 18-26 per piece FOB Shenzhen · women's listed styles from USD 13.99</td></tr>
+            <tr><th>Price</th><td>USD 18-26 per piece FOB Shenzhen · women's listed styles from USD 13.97</td></tr>
             <tr><th>Sampling</th><td>10-15 days · USD 45 (simple) or USD 100 (complex wash) per style, credited against the bulk invoice</td></tr>
             <tr><th>Bulk</th><td>30-35 days after approval and deposit</td></tr>
           </tbody>
@@ -193,9 +193,9 @@
           <tr><th>Wash programme</th><td>stone wash, enzyme wash, laser whiskers and ozone bleaching</td></tr>
           <tr><th>Sizes</th><td>Men's W28–W44; women's W24–W34; plus-size grading available on request.</td></tr>
           <tr><th>Trims and hardware</th><td>Buttons, rivets, zips and labels matched to your reference or listed in your tech pack. Branded hardware is available (tooling lead time applies).</td></tr>
-          <tr><th>Minimum order</th><td>150 pcs per style per colour. The per-colour minimum is quoted with the style; adding a colour to an existing style does not reset the style minimum.</td></tr>
+          <tr><th>Minimum order</th><td>150 pcs per style per colour. Adding a colour means another 150 pieces in that colour — the minimum is not shared across colours.</td></tr>
           <tr><th>Price band</th><td>USD 18–26 per piece, FOB Shenzhen, depending on fabric, wash and trim.</td></tr>
-          <tr><th>Women's jeans</th><td>From USD 13.99 per piece FOB Shenzhen for the listed women's styles.</td></tr>
+          <tr><th>Women's jeans</th><td>From USD 13.97 per piece FOB Shenzhen for the listed women's styles.</td></tr>
           <tr><th>Sampling</th><td>10–15 days. Sampling fee USD 45 (simple) or USD 100 (complex wash) per style, first sample credited against the bulk invoice.</td></tr>
           <tr><th>Bulk lead time</th><td>30–35 days after sample approval and deposit.</td></tr>
           <tr><th>Inspection</th><td>Final AQL inspection with a written report and carton marking per your packing list.</td></tr>
@@ -203,9 +203,10 @@
       </table>
       <p class="note"><strong>What we need from you to quote:</strong> flat sketches or a reference sample, a measurement sheet (or a size chart to work from), fabric direction (rigid or stretch), wash reference photos, trim and label requirements, and your delivery window.</p>
 
-      <p class="note"><strong>Why a pair of jeans can cost more than a jacket:</strong> our jacket listings are lightweight (10&ndash;12 oz) unisex styles at USD 16.57&ndash;18.67, while the standard men&rsquo;s jeans are 12&ndash;14 oz rigid denim with a full wash programme, which carries more fabric, more laundry time and more panel matching. Heavier or lined jackets are quoted separately.</p>
+      <p class="note"><strong>Why a pair of jeans can cost more than a jacket:</strong> our jacket listings are lightweight (10&ndash;12 oz) unisex styles at USD 16.57&ndash;22.7, while the standard men&rsquo;s jeans are 12&ndash;14 oz rigid denim with a full wash programme, which carries more fabric, more laundry time and more panel matching. Heavier or lined jackets are quoted separately.</p>
 
-      <h2>Wash development, not wash guessing</h2>
+      <p class="note">Sampling lead time: the 10&ndash;15 day figure is the blended planning range. The split is 7&ndash;10 working days for a simple style and 15&ndash;20 working days when a new wash is developed &mdash; the <a href="/faq/">FAQ</a> has the full table.</p>
+    <h2>Wash development, not wash guessing</h2>
       <p>Jeans are judged on the wash. We develop the wash against an approved standard and keep a sealed reference for the order, so bulk is checked against the same physical sample instead of a photograph. If your brief is a vintage reproduction, expect the sample stage to carry most of the work — that is normal and it is priced into the sample, not into the bulk unit price.</p>
 
       <h2>Styles we produce for this category</h2>
@@ -389,5 +390,6 @@
   if(!choice()){show();}
 })();
 </script>
+<script>(function(){var h=document.querySelector('.site-head'),b=h&&h.querySelector('.nav-toggle');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('nav-open');b.setAttribute('aria-expanded',o?'true':'false');});Array.prototype.forEach.call(h.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>

@@ -38,7 +38,7 @@
    "name": "How much do custom jeans cost?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "USD 18–26 per piece FOB Shenzhen, depending on fabric weight, wash and trims. Denim jackets start at USD 16.57–18.67, skirts at USD 14–19 and dresses at USD 14–19. Wash development is priced separately in the quotation; the standard wash programme is included in the band."
+    "text": "USD 18–26 per piece FOB Shenzhen, depending on fabric weight, wash and trims. Denim shirts run USD 14.80–18.80, denim jackets USD 16.57–22.7, skirts USD 14–19 and dresses USD 14–19. Wash development is priced separately in the quotation; the standard wash programme is included in the band."
    }
   },
   {
@@ -62,7 +62,7 @@
    "name": "Are you GRS or BSCI certified?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. We do not hold OEKO-TEX Standard 100. We are SMETA audited and hold US CPSIA GCC and RoHS certificates. We do not hold GRS, amfori BSCI or ISO 9001, and we do not claim them. If recycled content or a BSCI report is mandatory for your programme, tell us before the quotation."
+    "text": "No. We do not hold GRS, amfori BSCI or ISO 9001. We are SMETA audited and hold US CPSIA GCC and RoHS certificates. We do not claim GRS or BSCI. If recycled content or a BSCI report is mandatory for your programme, tell us before the quotation."
    }
   },
   {
@@ -168,7 +168,7 @@
 
 <header class="site-head"><div class="wrap">
   <a class="brand" href="/"><span class="brand-mark" style="display:block"><img src="/assets/img/logo-zuoyu.png" alt="Zuoyu Garment — denim OEM manufacturer" width="487" height="96" style="display:block;height:1.95rem;width:auto" decoding="async"></span><span class="brand-sub">Garment · Denim OEM</span></a>
-  <nav class="nav" aria-label="Main">
+  <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button> <nav class="nav" id="site-nav" aria-label="Main">
     <a href="/#products">Products</a>
     <a href="/capabilities/">Capabilities</a>
     <a href="/factory-certifications/">Factory &amp; Certifications</a>
@@ -201,7 +201,7 @@
           <p>150 pieces per style per colour. A two-colour style is therefore 150 + 150 = 300 pieces, and a three-colour style is 450. Adding a colour to an existing style means another 150 pieces in that colour — the minimum is not shared across colours.</p></details>
 
         <details><summary>How much do custom jeans cost?</summary>
-          <p>USD 18–26 per piece FOB Shenzhen, depending on fabric weight, wash and trims. Denim jackets start at USD 16.57–18.67, skirts at USD 14–19 and dresses at USD 14–19. Wash development is priced separately in the quotation so you can see what the finish costs.</p></details>
+          <p>USD 18–26 per piece FOB Shenzhen, depending on fabric weight, wash and trims. Denim shirts run USD 14.80–18.80, denim jackets USD 16.57–22.7, skirts USD 14–19 and dresses USD 14–19. Wash development is priced separately in the quotation so you can see what the finish costs.</p></details>
 
         <details><summary>How long does a sample take?</summary>
           <p>10–15 days for a first sample, shipped with a measurement report against your size chart and daylight wash photographs. The sample fee is USD 45 (simple) or USD 100 (complex wash) per style and is credited against the bulk invoice.</p></details>
@@ -224,7 +224,7 @@
           <p>30–35 days after sample approval and deposit. Weekly photo updates are sent at cutting, sewing and wash stages.</p></details>
 
         <details><summary>Are you GRS or BSCI certified?</summary>
-          <p>No. We do not hold OEKO-TEX Standard 100. We are SMETA audited and hold US CPSIA GCC and RoHS certificates. We do not hold GRS, amfori BSCI or ISO 9001, and we do not claim them. If recycled content or a BSCI report is mandatory for your programme, tell us before the quotation — we would rather lose the quotation than the deposit.</p></details>
+          <p>No. We do not hold GRS, amfori BSCI or ISO 9001. We are SMETA audited and hold US CPSIA GCC and RoHS certificates. We do not claim GRS or BSCI. If recycled content or a BSCI report is mandatory for your programme, tell us before the quotation — we would rather lose the quotation than the deposit.</p></details>
 
         <details><summary>Do you hold OEKO-TEX certification?</summary>
           <p>No. We do not hold OEKO-TEX Standard 100, and we will not describe denim as OEKO-TEX certified. We are SMETA audited (ZAA600231250) and hold US CPSIA GCC (BYT26080342) and RoHS (MTL24120600306R01). If your programme requires OEKO-TEX, tell us before quotation.</p></details>
@@ -357,5 +357,6 @@
   if(!choice()){show();}
 })();
 </script>
+<script>(function(){var h=document.querySelector('.site-head'),b=h&&h.querySelector('.nav-toggle');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('nav-open');b.setAttribute('aria-expanded',o?'true':'false');});Array.prototype.forEach.call(h.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>

@@ -68,7 +68,7 @@
 <body>
 <header class="site-head"><div class="wrap">
   <a class="brand" href="/"><span class="brand-mark" style="display:block"><img src="/assets/img/logo-zuoyu.png" alt="Zuoyu Garment — denim OEM manufacturer" width="487" height="96" style="display:block;height:1.95rem;width:auto" decoding="async"></span><span class="brand-sub">Garment · Denim OEM</span></a>
-  <nav class="nav" aria-label="Main">
+  <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button> <nav class="nav" id="site-nav" aria-label="Main">
     <a href="/#products" aria-current="page">Products</a>
     <a href="/capabilities/">Capabilities</a>
     <a href="/factory-certifications/">Factory &amp; Certifications</a>
@@ -126,7 +126,7 @@
 <li><strong>Wash development is its own line.</strong> A one-step enzyme wash and a five-step vintage reproduction are different products; that is why wash is never folded into a single garment price.</li>
 <li><strong>Freight hurts small runs most.</strong> FOB Shenzhen means the goods are yours once loaded; a 150-piece shipment carries the same fixed costs as a 1,500-piece one, spread over a tenth of the units.</li>
 </ul>
-<p>At our bands a 150-piece run lands roughly here: women's jeans from USD 13.97, men's jeans from USD 18, denim jackets USD 16.57–18.67, shirts USD 17.65–23.53, dresses and skirts USD 14–19. A costed quotation against your tech pack or reference garment is the only number that holds.</p>
+<p>At our bands a 150-piece run lands roughly here: women's jeans from USD 13.97, men's jeans from USD 18, denim jackets USD 16.57–22.7, shirts USD 14.80–18.80, dresses and skirts USD 14–19. A costed quotation against your tech pack or reference garment is the only number that holds.</p>
 <h2>Why small batches cost more per piece</h2>
 <p>Three fixed constraints, none of them sewing speed:</p>
 <p><strong>Fabric dye lots.</strong> Mills sell by roll and by dye lot. A small dye lot is the real floor under any order; below it the mill will not open the loom, and buying from stock limits your wash options.</p>
@@ -261,5 +261,6 @@
   if(!choice()){show();}
 })();
 </script>
+<script>(function(){var h=document.querySelector('.site-head'),b=h&&h.querySelector('.nav-toggle');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('nav-open');b.setAttribute('aria-expanded',o?'true':'false');});Array.prototype.forEach.call(h.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>

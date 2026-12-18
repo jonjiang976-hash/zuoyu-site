@@ -151,7 +151,7 @@
 <body>
 <header class="site-head"><div class="wrap">
   <a class="brand" href="/"><span class="brand-mark" style="display:block"><img src="/assets/img/logo-zuoyu.png" alt="Zuoyu Garment — denim OEM manufacturer" width="487" height="96" style="display:block;height:1.95rem;width:auto" decoding="async"></span><span class="brand-sub">Garment · Denim OEM</span></a>
-  <nav class="nav" aria-label="Main">
+  <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button> <nav class="nav" id="site-nav" aria-label="Main">
     <a href="/#products" aria-current="page">Products</a>
     <a href="/capabilities/">Capabilities</a>
     <a href="/factory-certifications/">Factory &amp; Certifications</a>
@@ -177,7 +177,7 @@
   <section>
     <div class="wrap">
       <div class="answer">
-        <p><strong>Short answer:</strong> send a tech pack or a reference garment with a size chart; we return a costed quotation in 2 working days with the wash priced separately; you approve a sample in 10-15 days; bulk ships 30-35 days after approval and deposit. No payment is requested before you have seen the itemised quotation.</p>
+        <p><strong>Short answer:</strong> send a tech pack or a reference garment with a size chart; we return a costed quotation in 2 working days with the wash included in the band and shown as its own line; you approve a sample in 10-15 days; bulk ships 30-35 days after approval and deposit. No payment is requested before you have seen the itemised quotation.</p>
       </div>
 
       <h2>The four steps</h2>
@@ -219,7 +219,7 @@
       <table class="fact-table">
         <caption>Order terms — production and payment</caption>
         <tbody>
-          <tr><th>Minimum order</th><td>150 pcs per style per colour. Adding a colour to an existing style does not reset the style minimum.</td></tr>
+          <tr><th>Minimum order</th><td>150 pcs per style per colour. Adding a colour means another 150 pieces in that colour — the minimum is not shared across colours.</td></tr>
           <tr><th>Sampling</th><td>USD 45 (simple) or USD 100 (complex wash) per style, credited against the bulk invoice for the same style. 10-15 days.</td></tr>
           <tr><th>Bulk lead time</th><td>30-35 days after sample approval and deposit; 35-45 days when custom hardware tooling is involved.</td></tr>
           <tr><th>Payment</th><td>30% deposit with the order, 70% before shipment, against the inspection report. Terms confirmed on the proforma invoice.</td></tr>
@@ -342,5 +342,6 @@
   if(!choice()){show();}
 })();
 </script>
+<script>(function(){var h=document.querySelector('.site-head'),b=h&&h.querySelector('.nav-toggle');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('nav-open');b.setAttribute('aria-expanded',o?'true':'false');});Array.prototype.forEach.call(h.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>
