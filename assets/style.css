@@ -465,3 +465,16 @@ html.zy-consent-open .wa{bottom:112px}
   .wt-table caption{font-size:.68rem!important}
 }
 @media (max-width:700px){.trims-scroll>.fact-table{min-width:540px}}
+/* header single row 701-1440 */
+@media (min-width:701px) and (max-width:1440px){
+  .site-head .wrap{gap:1.4rem}
+  .nav{gap:1rem;font-size:.83rem}
+  .nav a{padding:.3rem 0}
+  .lang-switch{margin-left:.55rem;padding-left:.55rem;gap:.38rem;font-size:.7rem}
+  .head-cta{padding:.72rem 1rem;font-size:.7rem;letter-spacing:.09em}
+}
+@media (min-width:701px) and (max-width:1100px){
+  .nav{gap:.6rem;font-size:.76rem}
+  .lang-switch{margin-left:.35rem;padding-left:.35rem;gap:.28rem;font-size:.64rem}
+  .head-cta{padding:.55rem .7rem;font-size:.64rem}
+}
