@@ -478,3 +478,8 @@ html.zy-consent-open .wa{bottom:112px}
   .lang-switch{margin-left:.35rem;padding-left:.35rem;gap:.28rem;font-size:.64rem}
   .head-cta{padding:.55rem .7rem;font-size:.64rem}
 }
+/* ---------- audit P5: WhatsApp button stability (safe area + layer) ---------- */
+.wa{right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:55;-webkit-transform:translate3d(0,0,0);transform:translate3d(0,0,0)}
+@media (max-width:700px){
+  html.zy-consent-open .wa{bottom:calc(184px + env(safe-area-inset-bottom,0px))}
+}
