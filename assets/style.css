@@ -466,7 +466,7 @@ html.zy-consent-open .wa{bottom:112px}
 }
 @media (max-width:700px){.trims-scroll>.fact-table{min-width:540px}}
 /* header single row 701-1440 */
-@media (min-width:701px) and (max-width:1440px){
+@media (min-width:701px) and (max-width:1600px){
   .site-head .wrap{gap:1.4rem}
   .nav{gap:1rem;font-size:.83rem}
   .nav a{padding:.3rem 0}
@@ -482,4 +482,21 @@ html.zy-consent-open .wa{bottom:112px}
 .wa{right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:55;-webkit-transform:translate3d(0,0,0);transform:translate3d(0,0,0)}
 @media (max-width:700px){
   html.zy-consent-open .wa{bottom:calc(184px + env(safe-area-inset-bottom,0px))}
+}
+
+/* ---------- P7: services menu, header WhatsApp on phones ---------- */
+.nav-group{position:relative;display:inline-flex;align-items:center}
+.nav-group-link::after{content:"\25BE";font-size:.66em;margin-left:.28em;opacity:.55;position:relative;top:-.05em}
+.nav-drop{display:none;position:absolute;top:100%;left:-.7rem;min-width:226px;background:#fff;border:1px solid var(--line,#ddd);border-radius:8px;box-shadow:0 12px 30px rgba(18,38,61,.16);padding:.4rem 0;z-index:65}
+.nav-group:hover .nav-drop,.nav-group:focus-within .nav-drop{display:block}
+.nav-drop a{display:block;padding:.55rem .95rem;font-size:.84rem;line-height:1.35;white-space:nowrap;color:var(--ink-2,#555);border-bottom:0;text-decoration:none}
+.nav-drop a:hover{background:#f6f5f1;color:var(--ink,#12283f)}
+@media (max-width:700px){
+  .nav-group{display:block;width:100%}
+  .nav-group-link::after{content:"";margin:0}
+  .nav-drop{display:block;position:static;min-width:0;border:0;border-radius:0;box-shadow:none;padding:0 0 .35rem .9rem;background:transparent}
+  .nav-drop a{padding:.32rem 0;font-size:.84rem;border-bottom:1px solid #f0efe9}
+  .wa{top:10px;bottom:auto;right:111px;width:38px;height:38px;padding:.3rem;z-index:56}
+  .wa-ico{width:20px;height:20px}
+  html.zy-consent-open .wa{bottom:auto}
 }
