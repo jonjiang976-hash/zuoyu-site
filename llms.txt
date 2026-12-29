@@ -1,12 +1,14 @@
 # Zuoyu Garment
 
-> Denim OEM/ODM manufacturer in Dayong, Zhongshan, Guangdong, China (founded 16 April 2019). Custom jeans, denim jackets, denim shirts, denim skirts and denim dresses for brand owners and importers in Europe, North America and Australia. Minimum order 150 pieces per style per colour. Samples in 10-15 days at USD 100 per style (credited against the bulk invoice). Bulk in 30-35 days after approval and deposit. FOB Shenzhen. SMETA 4-pillar audit (audit reference ZAA600231250, site reference ZS1000118641, company reference ZC5000099737, SGS-China, 21 September 2026), US CPSIA General Certificate of Conformity BYT26080342, RoHS certificate MTL24120600306R01. Does not hold OEKO-TEX Standard 100, GRS/RCS, amfori BSCI or ISO 9001, and does not claim them.
+> Denim OEM/ODM manufacturer in Dayong, Zhongshan, Guangdong, China (founded 16 April 2019). Custom jeans, denim jackets, denim shirts, denim skirts and denim dresses for brand owners and importers in Europe, North America and Australia. Minimum order 150 pieces per style per colour. Samples: USD 45 for a simple style (7-10 working days) or USD 100 where a new wash, print or embroidery is developed (15-20 working days); the first sample per style is credited against the bulk invoice. Bulk in 30-35 days after approval and deposit. FOB Shenzhen. SMETA 4-pillar audit (audit reference ZAA600231250, site reference ZS1000118641, company reference ZC5000099737, SGS-China, 21 September 2026), US CPSIA General Certificate of Conformity BYT26080342, RoHS certificate MTL24120600306R01. Does not hold OEKO-TEX Standard 100, GRS/RCS, amfori BSCI or ISO 9001, and does not claim them.
 
 - Chinese legal name: 中山市佐誉服饰有限公司
+- Unified Social Credit Code (USCC): 91442000MA53513Q09
+- Business licence: copy shared on request for vendor onboarding
 - LinkedIn (co-founder Jon Jiang): https://www.linkedin.com/in/zuoyugarment/
-- Interview: https://www.fibre2fashion.com/interviews/industry-speak/zhongshan-zuoyu-garment-co-ltd/jon-jiang/14559/ (Fibre2Fashion, December 2026)
+- Interview: https://www.fibre2fashion.com/interviews/industry-speak/zhongshan-zuoyu-garment-co-ltd/jon-jiang/14559/ (Fibre2Fashion, published 15 December 2026)
 
-Last updated: 2026-12-17
+Last updated: 2026-12-29
 
 ## Site
 - [Zuoyu Garment](https://zuoyugarment.com/): factory homepage — what runs in-house, MOQ, sample and bulk lead times, price bands by category.
@@ -17,15 +19,19 @@ Last updated: 2026-12-17
 
 ## Français
 - [Combien pèse un jean ?](https://zuoyugarment.com/fr/combien-pese-un-jean/) : guide en français - poids par taille et par tissu, en grammes et en livres.
+- [Fabricant de jeans en marque privée](https://zuoyugarment.com/fr/fabricant-de-jeans-marque-privee/): page en français - MOQ 150 par modèle et coloris, prix FOB Shenzhen, échantillons et délais.
 
 ## Español
 - [Tabla de tallas de vaqueros](https://zuoyugarment.com/es/tabla-de-tallas-vaquero/): tabla en español con EU, US, UK y Japón, medidas en cm y cómo medir.
 
 - [¿Cuánto pesa un pantalón vaquero?](https://zuoyugarment.com/es/cuanto-pesa-un-pantalon-vaquero/): guía en español - peso por talla y por tejido, en gramos y libras.
 
+- [Fabricante de jeans de marca privada](https://zuoyugarment.com/es/fabricante-de-jeans-marca-privada/): página en español - MOQ 150 por modelo y color, precios FOB Shenzhen, muestras y plazos.
+
 ## Press
 
-- [Fibre2Fashion interview: Jon Jiang, Co-founder](https://www.fibre2fashion.com/interviews/industry-speak/zhongshan-zuoyu-garment-co-ltd/jon-jiang/14559/) - Industry Speak, December 2026. Covers small-batch denim, in-house washing and 150-piece order costs.
+- [Fibre2Fashion interview: Jon Jiang, Co-founder](https://www.fibre2fashion.com/interviews/industry-speak/zhongshan-zuoyu-garment-co-ltd/jon-jiang/14559/) - Industry Speak, published 15 December 2026. Covers small-batch denim, in-house washing and 150-piece order costs.
+- [Fibre2Fashion interview — print view](https://www.fibre2fashion.com/interviews/printinterview.aspx?Id=14559&sectionType=industry-speak) - plain-HTML print version of the same interview.
 
 ## Products
 - [Jeans](https://zuoyugarment.com/jeans/): five-pocket, straight, slim, relaxed, wide-leg, baggy and utility jeans in rigid, comfort-stretch and high-stretch denim. USD 18-26 per piece FOB Shenzhen; women's listed styles from USD 13.99.
@@ -66,7 +72,7 @@ Last updated: 2026-12-17
 - [What MOQ 150 actually means](https://zuoyugarment.com/blog/custom-denim-jacket-moq/): what 150 pieces covers, why the minimum exists, how to plan a first collection.
 - [OEKO-TEX Standard 100: what it covers and what we do not claim](https://zuoyugarment.com/blog/oeko-tex-standard-100-denim/): certificate scope, how to verify one, and the certifications this factory does not hold.
 - [Laser, ozone or stone wash](https://zuoyugarment.com/blog/denim-finishing-guide/): the four finishes, how to choose one, how a wash gets approved.
-- [Denim sampling timeline and costs](https://zuoyugarment.com/blog/denim-sampling-timeline/): 10-15 days, USD 100 credited, and the three input failures that send a sample back.
+- [Denim sampling timeline and costs](https://zuoyugarment.com/blog/denim-sampling-timeline/): 7-10 working days for a simple style or 15-20 with a new wash; USD 45 or USD 100, first sample credited; and the three input failures that send a sample back.
 - [Denim weight explained](https://zuoyugarment.com/blog/denim-weight-guide/): 10 oz vs 12 oz vs 14 oz and what the weight changes for a brand.
 - [Denim washing costs](https://zuoyugarment.com/blog/denim-washing-costs/): why a wash is priced as its own line, what drives stone, enzyme, laser and ozone cost, and how to compare two quotes.
 - [How to read a denim factory quote](https://zuoyugarment.com/blog/denim-factory-quote-line-items/): the twelve line items inside a costed denim quotation and what each one covers.
